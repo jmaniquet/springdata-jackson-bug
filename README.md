@@ -1,0 +1,1 @@
+# springdata-jackson-bug
